@@ -17,7 +17,6 @@ A developer focused on building practical solutions, constantly learning, and gr
 - SQL  
 
 ## 🔒 How to reach me
-- LinkedIn: www.linkedin.com/in/pedro-souza-martins-88b874242/
 - Email: pedrosouzamartins51@gmail.com
 
 
